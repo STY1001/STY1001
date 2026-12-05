@@ -30,7 +30,7 @@
 - 💻 I use Windows btw
 
 ### 💸 Support me:
-- XMR: 875s6B12rg67p75n9UHnC6Gwenjd44cmpEEGwerUvxfEMyxEoAdGrBbUphuKE9fVDm54x3H3WetJHc6R8DHrgXyiHAMoj5c
+- XMR: 8AwYQxSEZg799AhjMiFRaLRYhLVTmFd3a2rkuju2WoeVHaN2nhzTf7SSGRSVLab9w84uPke7vCwbbcoaCjgwamMDJhVexat
 - BTC: bc1qshlheq4y8pnlw20n0agtcxlsw7un9ar4fxmfay
 
 ### ℹ️ My stats:
